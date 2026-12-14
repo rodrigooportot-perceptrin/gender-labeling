@@ -129,5 +129,3 @@ Gemma lidera en 3 de 5 métricas Macro, mientras que Nemo alcanza mejores puntaj
 Llama y Small tienen peores resultados en precisión y alto recall para mujer, esto indica que catalogan nombres erróneamente como mujer cuando corresponden a otras categorías.
 
 Para efectos de este trabajo, la precisión es la métrica de mayor importancia, puesto que perder un nombre claro es más costoso que acertar ambigüedades con éxito. Esto porque las categorías de desconocido_sigla y desconocido_ambiguo tienen menor presencia en proporción dentro del conjunto total de nombres.
-
-Comparando con el año anterior, los resultados son similares al comparar el subindicador con su metodología del año 2025 y esta nueva versión.
